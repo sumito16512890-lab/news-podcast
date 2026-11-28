@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>11月29日のニュース</title>
+      <description>高市首相側の企業献金報道、防衛費60兆円弱で調整、日経平均5万8,000円台、マリニンがNHK杯優勝など全17本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-11-29.mp3" length="2223597" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>277</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>11月28日のニュース</title>
       <description>文科相の問責案否決、日経平均5万8700円台、訪日客が10月最多、個人情報の漏えい相次ぐなど全26本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-11-28.mp3" length="5649645" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-11-20</guid>
       <pubDate>Fri, 20 Nov 2026 06:00:00 +0900</pubDate>
       <itunes:duration>664</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>11月19日のニュース</title>
-      <description>日中首脳が握手、日露首脳が直接対話、熊本で震度5弱、受刑者の選挙権制限は合憲、EV新税など全27本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-11-19.mp3" length="5686125" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-11-19</guid>
-      <pubDate>Thu, 19 Nov 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>710</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
