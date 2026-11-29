@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>11月30日のニュース</title>
+      <description>日経平均5万8,711円、トートー半導体で急成長、高市内閣の不支持が支持を上回る、バスケ男子W杯出場など全28本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-11-30.mp3" length="5996205" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>749</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>11月29日のニュース</title>
       <description>高市首相側の企業献金報道、防衛費60兆円弱で調整、日経平均5万8,000円台、マリニンが優勝など全25本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-11-29.mp3" length="5334573" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-11-21</guid>
       <pubDate>Sat, 21 Nov 2026 06:00:00 +0900</pubDate>
       <itunes:duration>720</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>11月20日のニュース</title>
-      <description>高市首相が外遊から帰国、アンソロピック上場でダウ急落、米中ロが史上初の首脳会談など全38本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-11-20.mp3" length="5319213" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-11-20</guid>
-      <pubDate>Fri, 20 Nov 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>664</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
