@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>12月1日のニュース</title>
+      <description>ハウス食品が壱番屋を710億円で譲渡、馬喰町駅で女性死亡、金正恩氏が訪中へ、鈴木誠也がパドレスと合意など全26本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-01.mp3" length="5407533" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>675</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>11月30日のニュース</title>
       <description>日経平均5万8,711円、トートー半導体で急成長、高市内閣の不支持が支持を上回る、バスケ男子W杯出場など全28本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-11-30.mp3" length="5996205" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-11-22</guid>
       <pubDate>Sun, 22 Nov 2026 06:00:00 +0900</pubDate>
       <itunes:duration>687</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>11月21日のニュース</title>
-      <description>安保3文書素案に原潜検討着手、日経平均3000円超下落、米中ロが初の3か国首脳会談など全26本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-11-21.mp3" length="5763309" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-11-21</guid>
-      <pubDate>Sat, 21 Nov 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>720</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
