@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>12月2日のニュース</title>
+      <description>日経平均6万円台、ゆうちょ銀行の優遇金利、書道が無形文化遺産に登録など全21本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-02.mp3" length="5653293" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>706</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月1日のニュース</title>
       <description>ハウス食品が壱番屋を710億円で譲渡、馬喰町駅で女性死亡、金正恩氏が訪中へ、鈴木誠也がパドレスと合意など全26本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-01.mp3" length="5407533" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-11-23</guid>
       <pubDate>Mon, 23 Nov 2026 06:00:00 +0900</pubDate>
       <itunes:duration>660</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>11月22日のニュース</title>
-      <description>アメリカ株急落・日経平均3000円安、電気自動車補助金が終了、福島で大雪孤立、島田麻央が優勝など全27本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-11-22.mp3" length="5497197" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-11-22</guid>
-      <pubDate>Sun, 22 Nov 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>687</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
