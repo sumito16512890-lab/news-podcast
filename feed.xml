@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>12月3日のニュース</title>
+      <description>円相場が一時161円台前半、日経平均6万632円、バフェット氏死去、ルフィ事件で死刑求刑など全20本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-03.mp3" length="5732973" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>716</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月2日のニュース</title>
       <description>日経平均6万円台、ゆうちょ銀行の優遇金利、書道が無形文化遺産に登録など全21本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-02.mp3" length="5653293" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-11-24</guid>
       <pubDate>Tue, 24 Nov 2026 06:00:00 +0900</pubDate>
       <itunes:duration>699</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>11月23日のニュース</title>
-      <description>関文科相の説明問題、非核三原則の例外検討、日経平均が大幅下落、アンソロピック上場など全27本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-11-23.mp3" length="5280621" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-11-23</guid>
-      <pubDate>Mon, 23 Nov 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>660</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
