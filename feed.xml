@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>12月4日のニュース</title>
+      <description>日銀が追加利上げの公算、クールジャパン機構の廃止要請、エルグランドが今年の車、塚原光男さん死去など全21本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-04.mp3" length="5595117" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>699</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月3日のニュース</title>
       <description>円相場が一時161円台前半、日経平均6万632円、バフェット氏死去、ルフィ事件で死刑求刑など全20本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-03.mp3" length="5732973" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-11-25</guid>
       <pubDate>Wed, 25 Nov 2026 06:00:00 +0900</pubDate>
       <itunes:duration>705</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>11月24日のニュース</title>
-      <description>エヌビディアのフアン氏がCEO復帰、地銀が定期預金金利を大幅引き上げ、関文科相の問責案協議へなど全27本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-11-24.mp3" length="5597229" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>699</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
