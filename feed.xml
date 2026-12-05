@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>12月6日のニュース</title>
+      <description>安保関連費12分野に拡充、ホンダ次期社長に四竈氏、裏金議員パーティー再開、イスラエル政権交代かなど全26本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-06.mp3" length="5740269" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>717</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月5日のニュース</title>
       <description>防衛費総額を首相が来週表明へ、日経平均が1665円安、楽天証券が補償検討、神戸市の空室税可決など全30本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-05.mp3" length="5749101" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-11-27</guid>
       <pubDate>Fri, 27 Nov 2026 06:00:00 +0900</pubDate>
       <itunes:duration>713</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>11月26日のニュース</title>
-      <description>米が日中EUに新関税案、日経平均が一時2100円超安、ANAがパイロット養成会社設立など全19本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-11-26.mp3" length="5794797" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-11-26</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>724</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
