@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>12月7日のニュース</title>
+      <description>日銀が今月1.5%へ利上げ方針、消費減税法案は参院へ、米国株23時間取引が開始など全17本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-07.mp3" length="2299437" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>287</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月6日のニュース</title>
       <description>安保関連費12分野に拡充、ホンダ次期社長に四竈氏、裏金議員パーティー再開、イスラエル政権交代かなど全26本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-06.mp3" length="5740269" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-11-28</guid>
       <pubDate>Sat, 28 Nov 2026 06:00:00 +0900</pubDate>
       <itunes:duration>706</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>11月27日のニュース</title>
-      <description>文科相の問責決議案採決、米の追加関税案、日経平均5万7千円台、いじめ・不登校が過去最多など全34本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-11-27.mp3" length="5707437" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>713</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
