@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>12月8日のニュース</title>
+      <description>テスラとスペースエックスが統合協議を打ち切り、消費減税法案は公明党が参院でも反対へ、防衛費10兆円超で調整など全29本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-08.mp3" length="5971437" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>746</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月7日のニュース</title>
       <description>日銀が今月1.5%へ利上げ方針、消費減税法案は参院へ、米国株23時間取引が開始など全32本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-07.mp3" length="5291949" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-11-29</guid>
       <pubDate>Sun, 29 Nov 2026 06:00:00 +0900</pubDate>
       <itunes:duration>666</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>11月28日のニュース</title>
-      <description>文科相の問責案否決、日経平均5万8700円台、訪日客が10月最多、個人情報の漏えい相次ぐなど全26本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-11-28.mp3" length="5649645" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-11-28</guid>
-      <pubDate>Sat, 28 Nov 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>706</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
