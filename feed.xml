@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>12月9日のニュース</title>
+      <description>防衛費の規模で首相が板挟み、物価高倒産が初の年間1000件超え、兵庫県議会で知事給与減額案を採決へなど全27本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-09.mp3" length="5314221" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>664</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月8日のニュース</title>
       <description>テスラとスペースエックスが統合協議を打ち切り、消費減税法案は公明党が参院でも反対へ、防衛費10兆円超で調整など全29本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-08.mp3" length="5971437" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-11-30</guid>
       <pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
       <itunes:duration>749</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>11月29日のニュース</title>
-      <description>高市首相側の企業献金報道、防衛費60兆円弱で調整、日経平均5万8,000円台、マリニンが優勝など全25本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-11-29.mp3" length="5334573" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-11-29</guid>
-      <pubDate>Sun, 29 Nov 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>666</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
