@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>12月10日のニュース</title>
+      <description>消費税減税法案の採決調整、非核三原則の例外検討、クロマグロ漁獲枠25%拡大、道新記者の勾留延長など全28本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-10.mp3" length="5711277" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>713</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月9日のニュース</title>
       <description>防衛費の規模で首相が板挟み、物価高倒産が初の年間1000件超え、兵庫県議会で知事給与減額案を採決へなど全27本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-09.mp3" length="5314221" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-12-01</guid>
       <pubDate>Tue, 01 Dec 2026 06:00:00 +0900</pubDate>
       <itunes:duration>675</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>11月30日のニュース</title>
-      <description>日経平均5万8,711円、トートー半導体で急成長、高市内閣の不支持が支持を上回る、バスケ男子W杯出場など全28本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-11-30.mp3" length="5996205" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>749</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
