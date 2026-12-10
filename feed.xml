@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>12月11日のニュース</title>
+      <description>国会の会期延長調整、安保関連費80兆円超、NY株一時1000ドル超安、島田麻央SP首位など全19本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-11.mp3" length="5714733" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>714</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月10日のニュース</title>
       <description>消費税減税法案の採決調整、非核三原則の例外検討、クロマグロ漁獲枠25%拡大、道新記者の勾留延長など全28本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-10.mp3" length="5711277" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-12-02</guid>
       <pubDate>Wed, 02 Dec 2026 06:00:00 +0900</pubDate>
       <itunes:duration>706</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月1日のニュース</title>
-      <description>ハウス食品が壱番屋を710億円で譲渡、馬喰町駅で女性死亡、金正恩氏が訪中へ、鈴木誠也がパドレスと合意など全26本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-01.mp3" length="5407533" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>675</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
