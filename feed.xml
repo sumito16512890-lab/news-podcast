@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>12月12日のニュース</title>
+      <description>防衛費66兆3000億円、消費減税法案の行方、日経平均2000円超安、陸自3尉死亡問題など全29本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-12.mp3" length="5733357" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>716</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月11日のニュース</title>
       <description>国会の会期延長調整、安保関連費80兆円超、NY株一時1000ドル超安、島田麻央SP首位など全19本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-11.mp3" length="5714733" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-12-03</guid>
       <pubDate>Thu, 03 Dec 2026 06:00:00 +0900</pubDate>
       <itunes:duration>716</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月2日のニュース</title>
-      <description>日経平均6万円台、ゆうちょ銀行の優遇金利、書道が無形文化遺産に登録など全21本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-02.mp3" length="5653293" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-12-02</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>706</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
