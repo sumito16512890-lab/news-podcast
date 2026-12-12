@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>12月13日のニュース</title>
+      <description>高市内閣の支持率が発後最低の55.5％、食品値上げの前倒し、旅行会社の倒産が過去10年で最多、島田麻央がGPファイナル初優勝など全31本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-13.mp3" length="5692461" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>711</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月12日のニュース</title>
       <description>防衛費66兆3000億円、消費減税法案の行方、日経平均2000円超安、陸自3尉死亡問題など全29本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-12.mp3" length="5733357" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-12-04</guid>
       <pubDate>Fri, 04 Dec 2026 06:00:00 +0900</pubDate>
       <itunes:duration>699</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月3日のニュース</title>
-      <description>円相場が一時161円台前半、日経平均6万632円、バフェット氏死去、ルフィ事件で死刑求刑など全20本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-03.mp3" length="5732973" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>716</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
