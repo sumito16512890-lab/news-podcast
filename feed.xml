@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>12月14日のニュース</title>
+      <description>臨時国会が23日まで延長、日銀が1.5％への利上げ方針、ココイチ売却、全日空が貨物停止など全29本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-14.mp3" length="5696493" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>712</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月13日のニュース</title>
       <description>高市内閣の支持率が発足後で最低の55.5％、食品値上げの前倒し、旅行会社の倒産が過去10年で最多、島田麻央がグランプリファイナル初優勝など全31本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-13.mp3" length="5692461" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-12-05</guid>
       <pubDate>Sat, 05 Dec 2026 06:00:00 +0900</pubDate>
       <itunes:duration>718</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月4日のニュース</title>
-      <description>日銀が追加利上げの公算、クールジャパン機構の廃止要請、エルグランドが今年の車、塚原光男さん死去など全21本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-04.mp3" length="5595117" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>699</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
