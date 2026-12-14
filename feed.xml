@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>12月15日のニュース</title>
+      <description>食料品の消費税減税法が成立、ルフィ事件の主犯格に死刑判決、20か国・地域首脳会議が開幕など全27本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-15.mp3" length="5481453" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>685</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月14日のニュース</title>
       <description>臨時国会が23日まで延長、日銀が1.5％への利上げ方針、ココイチ売却、全日空が貨物停止など全29本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-14.mp3" length="5696493" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 06:00:00 +0900</pubDate>
       <itunes:duration>717</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月5日のニュース</title>
-      <description>防衛費総額を首相が来週表明へ、日経平均が1665円安、楽天証券が補償検討、神戸市の空室税可決など全30本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-05.mp3" length="5749101" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-12-05</guid>
-      <pubDate>Sat, 05 Dec 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>718</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
