@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>12月16日のニュース</title>
+      <description>G20で高市首相が習主席と立ち話、陸自3尉死亡で陸幕長が釈明、トキエア経営破綻、円安161円台などあわせて27本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-16.mp3" length="5983725" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>747</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月15日のニュース</title>
       <description>食料品の消費税減税法が成立、ルフィ事件の主犯格に死刑判決、20か国・地域首脳会議が開幕など全27本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-15.mp3" length="5481453" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-12-07</guid>
       <pubDate>Mon, 07 Dec 2026 06:00:00 +0900</pubDate>
       <itunes:duration>661</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月6日のニュース</title>
-      <description>安保関連費12分野に拡充、ホンダ次期社長に四竈氏、裏金議員パーティー再開、イスラエル政権交代かなど全26本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-06.mp3" length="5740269" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>717</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
