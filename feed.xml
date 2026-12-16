@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>12月17日のニュース</title>
+      <description>陸自私的訓練で隊員逮捕へ、日銀が利上げ最終判断、ジーにじゅう閉幕、織田翔希が巨人入りなど全14本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-17.mp3" length="2112429" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>264</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月16日のニュース</title>
       <description>G20で高市首相が習主席と立ち話、陸自3尉死亡で陸幕長が釈明、トキエア経営破綻、円安161円台などあわせて27本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-16.mp3" length="5983725" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-12-08</guid>
       <pubDate>Tue, 08 Dec 2026 06:00:00 +0900</pubDate>
       <itunes:duration>746</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月7日のニュース</title>
-      <description>日銀が今月1.5%へ利上げ方針、消費減税法案は参院へ、米国株23時間取引が開始など全32本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-07.mp3" length="5291949" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-12-07</guid>
-      <pubDate>Mon, 07 Dec 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>661</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
