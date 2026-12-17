@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>12月18日のニュース</title>
+      <description>陸自私的訓練で5人逮捕、日銀が31年ぶり高水準の利上げへ、税制改正大綱、織田翔希が巨人入りなど全16本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-18.mp3" length="2409261" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>301</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月17日のニュース</title>
       <description>陸自私的訓練で隊員逮捕へ、日銀が利上げ最終判断、ジーにじゅう閉幕、織田翔希が巨人入りなど全27本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-17.mp3" length="5398317" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-12-09</guid>
       <pubDate>Wed, 09 Dec 2026 06:00:00 +0900</pubDate>
       <itunes:duration>664</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月8日のニュース</title>
-      <description>テスラとスペースエックスが統合協議を打ち切り、消費減税法案は公明党が参院でも反対へ、防衛費10兆円超で調整など全29本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-08.mp3" length="5971437" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>746</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
