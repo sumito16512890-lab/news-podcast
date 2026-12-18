@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>12月19日のニュース</title>
+      <description>北海道で震度5強・後発地震注意情報、日銀が1.5%に利上げ、安保3文書を閣議決定など全19本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-19.mp3" length="6216621" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>777</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月18日のニュース</title>
       <description>陸自私的訓練で5人逮捕、日銀が31年ぶり高水準の利上げへ、税制改正大綱、織田翔希が巨人入りなど全29本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-18.mp3" length="5429805" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-12-10</guid>
       <pubDate>Thu, 10 Dec 2026 06:00:00 +0900</pubDate>
       <itunes:duration>713</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月9日のニュース</title>
-      <description>防衛費の規模で首相が板挟み、物価高倒産が初の年間1000件超え、兵庫県議会で知事給与減額案を採決へなど全27本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-09.mp3" length="5314221" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>664</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
