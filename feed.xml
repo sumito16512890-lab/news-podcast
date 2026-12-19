@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>12月20日のニュース</title>
+      <description>東日本で大雪のおそれ、北海道・三陸沖後発地震注意情報、日銀利上げ後の預金金利上昇、米が日本企業3社を輸出規制など全26本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-20.mp3" length="5037357" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>629</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月19日のニュース</title>
       <description>北海道で震度5強・後発地震注意情報、日銀が1.5%に利上げ、安保3文書を閣議決定など全19本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-19.mp3" length="6216621" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-12-11</guid>
       <pubDate>Fri, 11 Dec 2026 06:00:00 +0900</pubDate>
       <itunes:duration>714</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月10日のニュース</title>
-      <description>消費税減税法案の採決調整、非核三原則の例外検討、クロマグロ漁獲枠25%拡大、道新記者の勾留延長など全28本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-10.mp3" length="5711277" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>713</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
