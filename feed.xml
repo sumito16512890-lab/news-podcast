@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>12月22日のニュース</title>
+      <description>2027年度予算案が過去最大に、三井住友信託銀行で最大377万人分の情報漏えいの疑い、井上尚弥が4団体王座を返上しフェザー級へなど全27本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-22.mp3" length="5967981" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>745</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月21日のニュース</title>
       <description>日銀の利上げと家計への影響、安保3文書の閣議決定、関東の大雪、エムワン優勝など全21本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-21.mp3" length="5396589" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-12-13</guid>
       <pubDate>Sun, 13 Dec 2026 06:00:00 +0900</pubDate>
       <itunes:duration>711</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月12日のニュース</title>
-      <description>防衛費66兆3000億円、消費減税法案の行方、日経平均2000円超安、陸自3尉死亡問題など全29本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-12.mp3" length="5733357" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-12-12</guid>
-      <pubDate>Sat, 12 Dec 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>716</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
