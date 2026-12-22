@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>12月23日のニュース</title>
+      <description>小泉防衛相が3回メール報告を受けていたと説明、衆院定数削減法案が参院で審議入り、日経平均は6万1千円台で下落、西日本で26日から大雪のおそれなど全22本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-23.mp3" length="5768685" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>721</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月22日のニュース</title>
       <description>2027年度予算案が過去最大に、三井住友信託銀行で最大377万人分の情報漏えいの疑い、井上尚弥が4団体王座を返上しフェザー級へなど全27本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-22.mp3" length="5967981" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-12-14</guid>
       <pubDate>Mon, 14 Dec 2026 06:00:00 +0900</pubDate>
       <itunes:duration>712</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月13日のニュース</title>
-      <description>高市内閣の支持率が発足後で最低の55.5％、食品値上げの前倒し、旅行会社の倒産が過去10年で最多、島田麻央がグランプリファイナル初優勝など全31本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-13.mp3" length="5692461" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-12-13</guid>
-      <pubDate>Sun, 13 Dec 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>711</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
