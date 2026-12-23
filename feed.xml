@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>12月24日のニュース</title>
+      <description>来年度予算案が過去最大、トヨタと日産が提携交渉、衆院定数削減法が成立など全30本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-24.mp3" length="6096621" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>762</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月23日のニュース</title>
       <description>小泉防衛相が3回メール報告を受けていたと説明、衆院定数削減法案が参院で審議入り、日経平均は6万1千円台で下落、西日本で26日から大雪のおそれなど全22本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-23.mp3" length="5768685" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-12-15</guid>
       <pubDate>Tue, 15 Dec 2026 06:00:00 +0900</pubDate>
       <itunes:duration>685</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月14日のニュース</title>
-      <description>臨時国会が23日まで延長、日銀が1.5％への利上げ方針、ココイチ売却、全日空が貨物停止など全29本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-14.mp3" length="5696493" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>712</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
