@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>12月25日のニュース</title>
+      <description>来年度予算案を閣議決定、日経平均6万円台、日産がホンダとトヨタに出資要請、菅野が巨人復帰など全29本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-25.mp3" length="5830701" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>728</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月24日のニュース</title>
       <description>来年度予算案が過去最大、トヨタと日産が提携交渉、衆院定数削減法が成立など全30本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-24.mp3" length="6096621" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-12-16</guid>
       <pubDate>Wed, 16 Dec 2026 06:00:00 +0900</pubDate>
       <itunes:duration>747</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月15日のニュース</title>
-      <description>食料品の消費税減税法が成立、ルフィ事件の主犯格に死刑判決、20か国・地域首脳会議が開幕など全27本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-15.mp3" length="5481453" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-12-15</guid>
-      <pubDate>Tue, 15 Dec 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>685</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
