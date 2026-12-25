@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>12月26日のニュース</title>
+      <description>2027年度予算案が過去最大の151兆円、ホンダが日産への出資検討、日本海側は警報級の大雪など全21本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-26.mp3" length="6106221" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>763</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月25日のニュース</title>
       <description>来年度予算案を閣議決定、日経平均6万円台、日産がホンダとトヨタに出資要請、菅野が巨人復帰など全29本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-25.mp3" length="5830701" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-12-17</guid>
       <pubDate>Thu, 17 Dec 2026 06:00:00 +0900</pubDate>
       <itunes:duration>674</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月16日のニュース</title>
-      <description>G20で高市首相が習主席と立ち話、陸自3尉死亡で陸幕長が釈明、トキエア経営破綻、円安161円台などあわせて27本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-16.mp3" length="5983725" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-12-16</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>747</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
