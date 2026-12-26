@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>12月27日のニュース</title>
+      <description>今季最強寒波で大雪、日経平均6万円台、ホルムズ海峡の輸送再開、中井亜美が全日本初優勝など全19本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-27.mp3" length="6358701" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>794</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月26日のニュース</title>
       <description>2027年度予算案が過去最大の151兆円、ホンダが日産への出資検討、日本海側は警報級の大雪など全21本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-26.mp3" length="6106221" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-12-18</guid>
       <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
       <itunes:duration>678</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月17日のニュース</title>
-      <description>陸自私的訓練で隊員逮捕へ、日銀が利上げ最終判断、ジーにじゅう閉幕、織田翔希が巨人入りなど全27本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-17.mp3" length="5398317" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>674</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
