@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>12月28日のニュース</title>
+      <description>宮崎県知事選で東国原氏が当選、三井住友FGがインドの銀行買収へ、全日本フィギュアで三浦佳生が優勝など全29本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-28.mp3" length="5546733" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>693</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月27日のニュース</title>
       <description>今季最強寒波で大雪、日経平均6万円台、ホルムズ海峡の輸送再開、中井亜美が全日本初優勝など全19本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-27.mp3" length="6358701" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-12-19</guid>
       <pubDate>Sat, 19 Dec 2026 06:00:00 +0900</pubDate>
       <itunes:duration>777</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月18日のニュース</title>
-      <description>陸自私的訓練で5人逮捕、日銀が31年ぶり高水準の利上げへ、税制改正大綱、織田翔希が巨人入りなど全29本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-18.mp3" length="5429805" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>678</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
