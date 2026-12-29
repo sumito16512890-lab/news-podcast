@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>12月30日のニュース</title>
+      <description>ワタミTOB成立、円安162円台、垂水のバス事故、キューバ情勢など全29本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-30.mp3" length="5809005" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>726</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月29日のニュース</title>
       <description>植松聖死刑囚らの死刑執行、関文科相が辞任し後任に高階氏、米がキューバ攻撃、円一時162円台後半など全25本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-29.mp3" length="5979309" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-12-21</guid>
       <pubDate>Mon, 21 Dec 2026 06:00:00 +0900</pubDate>
       <itunes:duration>674</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月20日のニュース</title>
-      <description>東日本で大雪のおそれ、北海道・三陸沖後発地震注意情報、日銀利上げ後の預金金利上昇、米が日本企業3社を輸出規制など全28本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-20.mp3" length="5356461" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>669</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
