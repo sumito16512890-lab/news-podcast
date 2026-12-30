@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>12月31日のニュース</title>
+      <description>大納会で日経平均6万1000円台、三井住友FGのインド銀行買収報道、住宅ローン固定金利引き下げ、EUのロシア産LNG禁輸など全25本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-31.mp3" length="4450221" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>556</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月30日のニュース</title>
       <description>ワタミTOB成立、円安162円台、垂水のバス事故、キューバ情勢など全29本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-30.mp3" length="5809005" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-12-22</guid>
       <pubDate>Tue, 22 Dec 2026 06:00:00 +0900</pubDate>
       <itunes:duration>745</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月21日のニュース</title>
-      <description>日銀の利上げと家計への影響、安保3文書の閣議決定、関東の大雪、エムワン優勝など全21本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-21.mp3" length="5396589" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-12-21</guid>
-      <pubDate>Mon, 21 Dec 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>674</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
