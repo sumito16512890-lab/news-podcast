@@ -11,6 +11,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>1月1日のニュース</title>
+      <description>年頭所感、円相場162円台、米の中国車販売禁止、キューバ攻撃、森保監督ベルギー就任へなど全30本。</description>
+      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2027-01-01.mp3" length="5764845" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 +0900</pubDate>
+      <itunes:duration>720</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12月31日のニュース</title>
       <description>大納会で日経平均6万1000円台、三井住友FGのインド銀行買収報道、住宅ローン固定金利引き下げ、EUのロシア産LNG禁輸など全32本。</description>
       <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-31.mp3" length="5540973" type="audio/mpeg"/>
@@ -89,15 +98,6 @@
       <guid isPermaLink="false">news-2026-12-23</guid>
       <pubDate>Wed, 23 Dec 2026 06:00:00 +0900</pubDate>
       <itunes:duration>721</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月22日のニュース</title>
-      <description>2027年度予算案が過去最大に、三井住友信託銀行で最大377万人分の情報漏えいの疑い、井上尚弥が4団体王座を返上しフェザー級へなど全27本。</description>
-      <enclosure url="https://sumito16512890-lab.github.io/news-podcast/episodes/2026-12-22.mp3" length="5967981" type="audio/mpeg"/>
-      <guid isPermaLink="false">news-2026-12-22</guid>
-      <pubDate>Tue, 22 Dec 2026 06:00:00 +0900</pubDate>
-      <itunes:duration>745</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
